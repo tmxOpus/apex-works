@@ -1,0 +1,29 @@
+{
+  "passed": 24,
+  "checks": [
+    "18 selectable parts",
+    "All five scenes produce finite mesh and camera data",
+    "Base purchase spends once and raises level",
+    "Engine purchase installs and spends",
+    "Owned part can be reinstalled for free",
+    "Parts affect the intended stats",
+    "Insufficient funds cannot buy a part",
+    "Race advances without driving input",
+    "Paused race does not advance",
+    "Requested pit occurs at a start-line crossing",
+    "Pit replaces tyres and repairs vehicle",
+    "Skipping reaches a valid result",
+    "Finished race cannot award prize money twice",
+    "Full six-round championship completes",
+    "Championship points are conserved",
+    "New season preserves career and resets standings",
+    "Season tie is resolved by wins",
+    "Identical season records share a rank",
+    "Fixed simulation step is repeatable with fixed random seed",
+    "Rain tyres have an advantage on the wet round",
+    "Automatic pit rescues worn attacking tyres",
+    "Company name is HTML-escaped",
+    "Career is written to persistent storage",
+    "Race cameras and result scene produce finite render data"
+  ]
+}
